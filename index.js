@@ -1,7 +1,7 @@
 import express from "express";
 import mongoose from "mongoose";
 import studentRouter from "./roots/studentRouter.js";
-
+//hiiiiiiiiitest 1
 const app = express();
 app.use(express.json());
 
